@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- CUSTOMIZE: Update the page title with your name and discipline -->
+  <title>Alex Morgan — Software Engineer &amp; Interface Designer</title>
+  <meta name="description" content="Personal portfolio of Alex Morgan — selected software engineering work, experience, and contact." />
+
+  <!-- Google Fonts: Roboto (300, 400, 500, 700) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Roboto', 'sans-serif'],
+            serif: ['Roboto', 'sans-serif'],
+            mono: ['Roboto', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Enforce Roboto universally across every element */
+    *, *::before, *::after,
+    html, body, h1, h2, h3, h4, h5, h6, p, a, span, button, input, textarea, select, code, pre, label, li {
+      font-family: 'Roboto', sans-serif !important;
+    }
+
+    html, body {
+      background-color: #FFFFFF;
+      color: #111111;
+    }
+
+    /* Tabular numerals for years and indices */
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Clean subtle link underline transition */
+    .minimal-link {
+      text-decoration: underline;
+      text-decoration-color: #CCCCCC;
+      text-underline-offset: 4px;
+      transition: text-decoration-color 0.15s ease, color 0.15s ease;
+    }
+    .minimal-link:hover {
+      text-decoration-color: #111111;
+      color: #111111;
+    }
+  </style>
+</head>
+<body class="bg-[#FFFFFF] text-[#111111] antialiased selection:bg-[#111111] selection:text-[#FFFFFF]">
+
+  <!-- =====================================================================
+       TOP PREVIEW HELPER BAR (Downloadable)
+       Automatically stripped when clicking "Download index.html".
+  ====================================================================== -->
+  <div id="gh-helper-banner" class="bg-[#FFFFFF] text-[#666666] text-xs py-3 px-6 border-b border-[#EAEAEA]">
+    <div class="max-w-[720px] mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+      <span>
+        Edit <code class="text-[#111111]">CUSTOMIZE:</code> comments in <code class="text-[#111111]">index.html</code> for GitHub Pages.
+      </span>
+      <div class="flex items-center gap-4 shrink-0">
+        <button onclick="downloadCleanPortfolio()" class="text-[#111111] font-medium minimal-link cursor-pointer">
+          Download index.html
+        </button>
+        <button onclick="document.getElementById('gh-helper-banner').remove()" aria-label="Dismiss helper bar" class="text-[#888888] hover:text-[#111111] cursor-pointer">
+          Dismiss
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MAIN SINGLE-COLUMN EDITORIAL CONTAINER (max-width: 720px)
+  ====================================================================== -->
+  <div class="max-w-[720px] mx-auto px-6 py-16 sm:py-24">
+
+    <!-- ===================================================================
+         HEADER / INTRO
+    ==================================================================== -->
+    <header class="pb-16 border-b border-[#EAEAEA]">
+      <!-- CUSTOMIZE: Your Name -->
+      <h1 class="text-[2.25rem] font-medium tracking-[-0.02em] leading-[1.15] text-[#111111]">
+        Alex Morgan
+      </h1>
+
+      <!-- CUSTOMIZE: Your Role Subtitle -->
+      <p class="mt-2 text-base font-normal text-[#666666]">
+        Software Engineer &amp; Interface Designer
+      </p>
+
+      <!-- CUSTOMIZE: Brief 2-sentence bio -->
+      <p class="mt-6 text-[1rem] leading-[1.65] font-normal text-[#111111]">
+        I design and build fast, accessible web software with a focus on clean architecture and typographic clarity. Currently working on browser-based developer tools and resilient design systems.
+      </p>
+
+      <!-- CUSTOMIZE: Minimal inline text links -->
+      <nav aria-label="Primary links" class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-[#666666]">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="minimal-link">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="minimal-link">LinkedIn</a>
+        <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="minimal-link">X / Twitter</a>
+        <!-- CUSTOMIZE: Update email address below and in the Contact section -->
+        <button onclick="copyEmailAddress()" class="minimal-link text-[#666666] cursor-pointer">
+          alex@morgan.dev (Copy)
+        </button>
+      </nav>
+    </header>
+
+    <main class="space-y-20 pt-16">
+
+      <!-- =================================================================
+           01 / SELECTED WORK
+      ================================================================== -->
+      <section id="work">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-[#EAEAEA]">
+          <h2 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888]">
+            01 — Selected Work
+          </h2>
+
+          <!-- Lightweight Category Filter Links -->
+          <div class="flex items-center gap-5 text-xs" role="tablist" aria-label="Filter projects by category">
+            <button data-filter="all" class="work-filter font-medium text-[#111111] underline underline-offset-4 cursor-pointer">
+              All
+            </button>
+            <button data-filter="Web" class="work-filter text-[#888888] hover:text-[#111111] transition cursor-pointer">
+              Web
+            </button>
+            <button data-filter="Systems" class="work-filter text-[#888888] hover:text-[#111111] transition cursor-pointer">
+              Systems
+            </button>
+            <button data-filter="Design" class="work-filter text-[#888888] hover:text-[#111111] transition cursor-pointer">
+              Design
+            </button>
+          </div>
+        </div>
+
+        <!-- Vertical Project List separated by 1px #EAEAEA hairlines -->
+        <div id="work-list" class="divide-y divide-[#EAEAEA] border-b border-[#EAEAEA]"></div>
+      </section>
+
+      <!-- =================================================================
+           02 / EXPERIENCE
+      ================================================================== -->
+      <section id="experience">
+        <h2 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888] pb-5 border-b border-[#EAEAEA]">
+          02 — Experience
+        </h2>
+
+        <!-- CUSTOMIZE: Update with your roles, companies, dates, and one-line impact notes -->
+        <div class="divide-y divide-[#EAEAEA] border-b border-[#EAEAEA]">
+          <article class="py-6">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="text-base font-medium text-[#111111]">
+                Senior Frontend Engineer · <span class="font-normal text-[#666666]">Linearity Labs</span>
+              </h3>
+              <span class="text-xs tabular-nums text-[#888888]">2023 — Present</span>
+            </div>
+            <p class="mt-2 text-sm leading-[1.65] text-[#666666]">
+              Architected a virtualized canvas inspector handling 200k+ live events at 60fps while cutting initial bundle weight by 58%.
+            </p>
+          </article>
+
+          <article class="py-6">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="text-base font-medium text-[#111111]">
+                Design Systems Engineer · <span class="font-normal text-[#666666]">Vellum Press</span>
+              </h3>
+              <span class="text-xs tabular-nums text-[#888888]">2021 — 2023</span>
+            </div>
+            <p class="mt-2 text-sm leading-[1.65] text-[#666666]">
+              Built and maintained a zero-dependency accessible UI primitive library adopted across four editorial web applications.
+            </p>
+          </article>
+
+          <article class="py-6">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="text-base font-medium text-[#111111]">
+                Software Developer · <span class="font-normal text-[#666666]">Northwind Studio</span>
+              </h3>
+              <span class="text-xs tabular-nums text-[#888888]">2019 — 2021</span>
+            </div>
+            <p class="mt-2 text-sm leading-[1.65] text-[#666666]">
+              Delivered static publications, interactive data essays, and headless commerce storefronts for cultural and research clients.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           03 / CAPABILITIES & TOOLS
+      ================================================================== -->
+      <section id="capabilities">
+        <h2 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888] pb-5 border-b border-[#EAEAEA]">
+          03 — Capabilities &amp; Tools
+        </h2>
+
+        <!-- CUSTOMIZE: Plain-text row list without pill badges or tag clouds -->
+        <dl class="divide-y divide-[#EAEAEA] border-b border-[#EAEAEA] text-sm">
+          <div class="py-4 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4">
+            <dt class="sm:col-span-4 font-medium text-[#111111]">Languages</dt>
+            <dd class="sm:col-span-8 text-[#666666]">TypeScript, JavaScript (ES2024), HTML5, CSS3, SQL, Python</dd>
+          </div>
+          <div class="py-4 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4">
+            <dt class="sm:col-span-4 font-medium text-[#111111]">Frontend</dt>
+            <dd class="sm:col-span-8 text-[#666666]">React, Next.js, Tailwind CSS, Canvas 2D, SVG, WAI-ARIA Accessibility</dd>
+          </div>
+          <div class="py-4 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4">
+            <dt class="sm:col-span-4 font-medium text-[#111111]">Infrastructure</dt>
+            <dd class="sm:col-span-8 text-[#666666]">Git, GitHub Actions, GitHub Pages, Cloudflare Workers, Docker, Linux</dd>
+          </div>
+          <div class="py-4 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4">
+            <dt class="sm:col-span-4 font-medium text-[#111111]">Design</dt>
+            <dd class="sm:col-span-8 text-[#666666]">Figma, Design Systems, Editorial Typography, Interactive Prototyping</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- =================================================================
+           04 / CONTACT
+      ================================================================== -->
+      <section id="contact">
+        <h2 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888] pb-5 border-b border-[#EAEAEA]">
+          04 — Contact
+        </h2>
+
+        <div class="pt-6 space-y-8">
+          <!-- Direct Email Row -->
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <p class="text-sm text-[#666666]">
+              Reach out directly at
+              <!-- CUSTOMIZE: Your Email -->
+              <a id="email-address" href="mailto:alex@morgan.dev" class="text-[#111111] font-medium minimal-link ml-1">alex@morgan.dev</a>
+            </p>
+            <button onclick="copyEmailAddress()" id="copy-email-btn" class="text-xs text-[#666666] hover:text-[#111111] minimal-link cursor-pointer">
+              Copy address
+            </button>
+          </div>
+
+          <!--
+            CUSTOMIZE FORMSPREE:
+            Replace "YOUR_FORMSPREE_ID" with your endpoint ID from https://formspree.io
+          -->
+          <form id="contact-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" class="space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <label for="sender-name" class="block text-xs text-[#888888] mb-1">Name</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  required
+                  placeholder="Jane Doe"
+                  class="w-full py-2 text-sm text-[#111111] placeholder-[#AAAAAA] bg-transparent border-b border-[#EAEAEA] focus:border-[#111111] focus:outline-none transition"
+                />
+              </div>
+
+              <div>
+                <label for="sender-email" class="block text-xs text-[#888888] mb-1">Email</label>
+                <input
+                  type="email"
+                  id="sender-email"
+                  name="email"
+                  required
+                  placeholder="jane@example.com"
+                  class="w-full py-2 text-sm text-[#111111] placeholder-[#AAAAAA] bg-transparent border-b border-[#EAEAEA] focus:border-[#111111] focus:outline-none transition"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label for="sender-message" class="block text-xs text-[#888888] mb-1">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="3"
+                required
+                placeholder="Write a brief note..."
+                class="w-full py-2 text-sm text-[#111111] placeholder-[#AAAAAA] bg-transparent border-b border-[#EAEAEA] focus:border-[#111111] focus:outline-none transition resize-y"
+              ></textarea>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+              <button
+                type="submit"
+                class="px-5 py-2.5 bg-[#111111] text-[#FFFFFF] text-xs font-medium tracking-wide hover:bg-[#333333] transition cursor-pointer self-start"
+              >
+                Send message
+              </button>
+              <span id="form-status" class="text-xs text-[#666666]" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===================================================================
+         FOOTER
+    ==================================================================== -->
+    <footer class="mt-24 pt-6 border-t border-[#EAEAEA] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-[#888888]">
+      <!-- CUSTOMIZE: Footer copyright -->
+      <p>© <span id="current-year"></span> Alex Morgan</p>
+      <p>Hosted on GitHub Pages</p>
+    </footer>
+
+  </div>
+
+  <!-- =====================================================================
+       PURE WHITE MINIMALIST PROJECT DETAIL MODAL
+  ====================================================================== -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-[#FFFFFF]/90" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-[#FFFFFF] text-[#111111] border border-[#111111] max-w-[600px] w-full p-6 sm:p-10 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-4 pb-5 border-b border-[#EAEAEA]">
+        <div>
+          <div class="flex items-center gap-2 text-xs tabular-nums text-[#888888]">
+            <span id="modal-year"></span>
+            <span>·</span>
+            <span id="modal-category"></span>
+          </div>
+          <h3 id="modal-title" class="text-xl font-medium tracking-[-0.01em] text-[#111111] mt-1"></h3>
+        </div>
+        <button onclick="closeProjectModal()" aria-label="Close modal" class="text-xs text-[#666666] hover:text-[#111111] minimal-link cursor-pointer">
+          Close (Esc)
+        </button>
+      </div>
+
+      <div class="py-6 space-y-5 text-sm leading-[1.65]">
+        <div>
+          <h4 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888] mb-1.5">Overview</h4>
+          <p id="modal-summary" class="text-[#111111]"></p>
+        </div>
+
+        <div>
+          <h4 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888] mb-1.5">Architecture Notes</h4>
+          <p id="modal-architecture" class="text-[#666666]"></p>
+        </div>
+
+        <div>
+          <h4 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888] mb-1.5">Tech Stack</h4>
+          <p id="modal-stack" class="text-[#111111]"></p>
+        </div>
+      </div>
+
+      <div class="pt-5 border-t border-[#EAEAEA] flex items-center gap-6 text-xs font-medium">
+        <a id="modal-live" href="#" target="_blank" rel="noopener noreferrer" class="text-[#111111] minimal-link">
+          Live Deployment ↗
+        </a>
+        <a id="modal-source" href="#" target="_blank" rel="noopener noreferrer" class="text-[#666666] minimal-link">
+          Source Code ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MINIMAL CLICK-TO-COPY TOAST NOTIFICATION
+  ====================================================================== -->
+  <div id="copy-toast" class="fixed bottom-5 right-5 z-40 hidden bg-[#111111] text-[#FFFFFF] text-xs px-3.5 py-2" role="status" aria-live="polite">
+    <span id="copy-toast-text">Copied to clipboard</span>
+  </div>
+
+  <!-- =====================================================================
+       VANILLA JAVASCRIPT
+  ====================================================================== -->
+  <script>
+    // -----------------------------------------------------------------------
+    // 1. CUSTOMIZE: YOUR SELECTED WORK ITEMS
+    // Categories supported by filter tabs: 'Web', 'Systems', 'Design'
+    // -----------------------------------------------------------------------
+    const PROJECTS = [
+      {
+        id: 'monograph-reader',
+        year: '2026',
+        category: 'Web',
+        title: 'Monograph Static Reader',
+        summary: 'A distraction-free long-form publishing engine that compiles Markdown essays into sub-15KB static HTML pages with offline caching.',
+        architecture: 'Built a single-pass AST compiler in TypeScript with automatic footnote anchoring, responsive typographic rhythm, and zero client-side runtime overhead.',
+        stack: 'TypeScript, HTML5, CSS3, Service Workers',
+        liveUrl: 'https://example.com',
+        sourceUrl: 'https://github.com'
+      },
+      {
+        id: 'trace-grid',
+        year: '2025',
+        category: 'Systems',
+        title: 'TraceGrid Log Inspector',
+        summary: 'Browser-native structured log viewer capable of filtering and scrolling 250,000+ NDJSON records without main-thread frame drops.',
+        architecture: 'Offloaded line indexing and incremental regex search into a dedicated Web Worker paired with an HTML5 Canvas viewport renderer.',
+        stack: 'TypeScript, HTML5 Canvas, Web Workers',
+        liveUrl: 'https://example.com',
+        sourceUrl: 'https://github.com'
+      },
+      {
+        id: 'baseline-ui',
+        year: '2025',
+        category: 'Design',
+        title: 'Baseline Primitive System',
+        summary: 'A minimal set of unstyled, WAI-ARIA compliant interface primitives engineered for dense editorial tools and keyboard workflows.',
+        architecture: 'Implemented focus-trap management, roving tabindex, and deterministic keyboard shortcuts in modular vanilla TypeScript.',
+        stack: 'TypeScript, WAI-ARIA, Figma Tokens',
+        liveUrl: 'https://example.com',
+        sourceUrl: 'https://github.com'
+      },
+      {
+        id: 'schema-diff',
+        year: '2024',
+        category: 'Systems',
+        title: 'Local SQL Schema Diff',
+        summary: 'Client-side PostgreSQL DDL parser that compares database snapshots locally in the browser and generates clean migration scripts.',
+        architecture: 'Compiled a deterministic recursive-descent SQL tokenizer to WebAssembly so sensitive schemas never leave the local machine.',
+        stack: 'Rust, WebAssembly, Vanilla JavaScript',
+        liveUrl: 'https://example.com',
+        sourceUrl: 'https://github.com'
+      }
+    ];
+
+    // -----------------------------------------------------------------------
+    // 2. RENDER SELECTED WORK LIST & CATEGORY FILTERING
+    // -----------------------------------------------------------------------
+    const workListEl = document.getElementById('work-list');
+    const filterButtons = document.querySelectorAll('.work-filter');
+
+    function renderProjects(filter = 'all') {
+      const filtered = filter === 'all'
+        ? PROJECTS
+        : PROJECTS.filter(project => project.category === filter);
+
+      workListEl.innerHTML = filtered.map(project => `
+        <article
+          onclick="openProjectModal('${project.id}')"
+          class="py-6 group cursor-pointer flex flex-col sm:flex-row sm:items-baseline justify-between gap-2"
+        >
+          <div class="pr-4">
+            <h3 class="text-base font-medium text-[#111111] group-hover:underline underline-offset-4">
+              ${project.title}
+            </h3>
+            <p class="mt-1.5 text-sm leading-[1.65] text-[#666666]">
+              ${project.summary}
+            </p>
+          </div>
+          <div class="flex items-center gap-3 shrink-0 text-xs tabular-nums text-[#888888]">
+            <span>${project.category}</span>
+            <span>·</span>
+            <span>${project.year}</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('font-medium', 'text-[#111111]', 'underline', 'underline-offset-4');
+          b.classList.add('text-[#888888]');
+        });
+        btn.classList.add('font-medium', 'text-[#111111]', 'underline', 'underline-offset-4');
+        btn.classList.remove('text-[#888888]');
+        renderProjects(btn.dataset.filter);
+      });
+    });
+
+    // -----------------------------------------------------------------------
+    // 3. PROJECT DETAIL MODAL
+    // -----------------------------------------------------------------------
+    const projectModal = document.getElementById('project-modal');
+
+    function openProjectModal(id) {
+      const project = PROJECTS.find(p => p.id === id);
+      if (!project) return;
+
+      document.getElementById('modal-year').textContent = project.year;
+      document.getElementById('modal-category').textContent = project.category;
+      document.getElementById('modal-title').textContent = project.title;
+      document.getElementById('modal-summary').textContent = project.summary;
+      document.getElementById('modal-architecture').textContent = project.architecture;
+      document.getElementById('modal-stack').textContent = project.stack;
+      document.getElementById('modal-live').href = project.liveUrl;
+      document.getElementById('modal-source').href = project.sourceUrl;
+
+      projectModal.classList.remove('hidden');
+      projectModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeProjectModal() {
+      projectModal.classList.add('hidden');
+      projectModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    projectModal.addEventListener('click', e => {
+      if (e.target === projectModal) closeProjectModal();
+    });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !projectModal.classList.contains('hidden')) {
+        closeProjectModal();
+      }
+    });
+
+    // -----------------------------------------------------------------------
+    // 4. CLICK-TO-COPY EMAIL WITH TOAST FEEDBACK
+    // -----------------------------------------------------------------------
+    let toastTimeout;
+
+    function showToast(message) {
+      const toast = document.getElementById('copy-toast');
+      document.getElementById('copy-toast-text').textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2600);
+    }
+
+    function copyEmailAddress() {
+      const email = document.getElementById('email-address').textContent.trim();
+      const copyBtn = document.getElementById('copy-email-btn');
+      const helperInput = document.createElement('textarea');
+      helperInput.value = email;
+      document.body.appendChild(helperInput);
+      helperInput.select();
+      try {
+        document.execCommand('copy');
+        if (copyBtn) copyBtn.textContent = 'Copied';
+        showToast(`Copied ${email}`);
+        setTimeout(() => {
+          if (copyBtn) copyBtn.textContent = 'Copy address';
+        }, 2000);
+      } catch (err) {
+        showToast('Unable to copy email');
+      }
+      document.body.removeChild(helperInput);
+    }
+
+    // -----------------------------------------------------------------------
+    // 5. FORMSPREE CONTACT FORM SUBMISSION
+    // -----------------------------------------------------------------------
+    const contactForm = document.getElementById('contact-form');
+    const formStatus = document.getElementById('form-status');
+
+    contactForm.addEventListener('submit', async e => {
+      const endpoint = contactForm.getAttribute('action');
+      if (endpoint.includes('YOUR_FORMSPREE_ID')) {
+        e.preventDefault();
+        formStatus.textContent = 'Preview mode: add your Formspree ID in index.html to enable sending.';
+        contactForm.reset();
+        return;
+      }
+
+      e.preventDefault();
+      formStatus.textContent = 'Sending...';
+      try {
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          body: new FormData(contactForm),
+          headers: { 'Accept': 'application/json' }
+        });
+        if (response.ok) {
+          formStatus.textContent = 'Message sent. Thank you.';
+          contactForm.reset();
+        } else {
+          formStatus.textContent = 'Unable to send message. Please email directly.';
+        }
+      } catch (err) {
+        formStatus.textContent = 'Network error. Please email directly.';
+      }
+    });
+
+    // -----------------------------------------------------------------------
+    // 6. EXPORT CLEAN STANDALONE index.html FOR GITHUB PAGES
+    // -----------------------------------------------------------------------
+    function downloadCleanPortfolio() {
+      const clone = document.documentElement.cloneNode(true);
+      const banner = clone.querySelector('#gh-helper-banner');
+      if (banner) banner.remove();
+      const modal = clone.querySelector('#project-modal');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+      const toast = clone.querySelector('#copy-toast');
+      if (toast) toast.classList.add('hidden');
+
+      const cleanHtml = '<!DOCTYPE html>\n' + clone.outerHTML;
+      const blob = new Blob([cleanHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'index.html';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      showToast('Downloaded clean index.html');
+    }
+
+    // Initialize
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+    renderProjects('all');
+  </script>
+</body>
+</html>
