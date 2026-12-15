@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nurseto Nugroho — Senior Admissions Officer &amp; Data Analytics Specialist</title>
+  <meta name="description" content="Portfolio of Nurseto Nugroho — Senior Admissions Officer & Data Analytics Specialist based in Warsaw, Poland." />
+
+  <!-- Google Fonts: Roboto (300, 400, 400 italic, 500, 700) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Roboto', 'sans-serif'],
+            serif: ['Roboto', 'sans-serif'],
+            mono: ['Roboto', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Enforce Roboto universally across every element */
+    *, *::before, *::after,
+    html, body, h1, h2, h3, h4, h5, h6, p, a, span, button, input, textarea, select, code, pre, label, li, dt, dd {
+      font-family: 'Roboto', sans-serif !important;
+    }
+
+    html, body {
+      background-color: #FFFFFF;
+      color: #111111;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .minimal-link {
+      text-decoration: underline;
+      text-decoration-color: #CCCCCC;
+      text-underline-offset: 4px;
+      transition: text-decoration-color 0.15s ease, color 0.15s ease;
+    }
+    .minimal-link:hover {
+      text-decoration-color: #111111;
+      color: #111111;
+    }
+  </style>
+</head>
+<body class="bg-[#FFFFFF] text-[#111111] antialiased selection:bg-[#111111] selection:text-[#FFFFFF]">
+
+  <!-- =====================================================================
+       MAIN SINGLE-COLUMN EDITORIAL CONTAINER (max-width: 740px)
+  ====================================================================== -->
+  <div class="max-w-[740px] mx-auto px-6 py-16 sm:py-24">
+
+    <!-- ===================================================================
+         HEADER / INTRO
+    ==================================================================== -->
+    <header class="pb-16 border-b border-[#EAEAEA]">
+      <h1 class="text-[2.25rem] font-medium tracking-[-0.02em] leading-[1.15] text-[#111111]">
+        Nurseto Nugroho
+      </h1>
+
+      <p class="mt-2 text-base font-normal text-[#666666]">
+        Senior Admissions Officer &amp; Data Analytics Specialist · Warsaw, Poland
+      </p>
+
+      <p class="mt-6 text-[1rem] leading-[1.65] font-normal text-[#111111]">
+        Admissions professional focused on process improvement, data analysis, and operational efficiency. Turning complex admissions and educational workflows into streamlined systems, using data and automation to inform decision-making and elevate experiences for international families and teams.
+      </p>
+
+      <nav aria-label="Primary links" class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-[#666666]">
+        <a href="https://www.linkedin.com/in/nursetonugroho" target="_blank" rel="noopener noreferrer" class="minimal-link">
+          LinkedIn ↗
+        </a>
+        <a href="tel:+48515594917" class="minimal-link tabular-nums">
+          +48 515 594 917
+        </a>
+        <button onclick="copyEmailAddress()" class="minimal-link text-[#666666] cursor-pointer">
+          nursetodwinugroho21@gmail.com (Copy)
+        </button>
+      </nav>
+    </header>
+
+    <main class="space-y-20 pt-16">
+
+      <!-- =================================================================
+           01 / SELECTED INITIATIVES & WORK
+      ================================================================== -->
+      <section id="work">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-[#EAEAEA]">
+          <h2 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888]">
+            01 — Selected Initiatives &amp; Work
+          </h2>
+
+          <!-- Category Filter Tabs -->
+          <div class="flex flex-wrap items-center gap-5 text-xs" role="tablist" aria-label="Filter initiatives by category">
+            <button data-filter="all" class="work-filter font-medium text-[#111111] underline underline-offset-4 cursor-pointer">
+              All
+            </button>
+            <button data-filter="Data & Systems" class="work-filter text-[#888888] hover:text-[#111111] transition cursor-pointer">
+              Data &amp; Systems
+            </button>
+            <button data-filter="Operations" class="work-filter text-[#888888] hover:text-[#111111] transition cursor-pointer">
+              Operations
+            </button>
+            <button data-filter="Programs" class="work-filter text-[#888888] hover:text-[#111111] transition cursor-pointer">
+              Programs
+            </button>
+          </div>
+        </div>
+
+        <!-- Vertical Initiative List separated by 1px #EAEAEA hairlines -->
+        <div id="work-list" class="divide-y divide-[#EAEAEA] border-b border-[#EAEAEA]"></div>
+      </section>
+
+      <!-- =================================================================
+           02 / EXPERIENCE
+      ================================================================== -->
+      <section id="experience">
+        <h2 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888] pb-5 border-b border-[#EAEAEA]">
+          02 — Experience
+        </h2>
+
+        <div class="divide-y divide-[#EAEAEA] border-b border-[#EAEAEA]">
+          <article class="py-6">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="text-base font-medium text-[#111111]">
+                Senior Admissions Officer · <span class="font-normal text-[#666666]">American School of Warsaw</span>
+              </h3>
+              <span class="text-xs tabular-nums text-[#888888]">Aug 2022 — Present · Warsaw, Poland</span>
+            </div>
+            <p class="mt-2 text-sm leading-[1.65] text-[#666666]">
+              Lead prospective family journey (1,000+ students, 50+ nationalities), OpenApply CRM administration, real-time enrollment analytics, automated Google Workspace workflows, and major admissions events (Open Houses, Orientations, Embassy &amp; Relocation briefings).
+            </p>
+          </article>
+
+          <article class="py-6">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="text-base font-medium text-[#111111]">
+                Mathematics &amp; ESL Teacher · <span class="font-normal text-[#666666]">Active School Warsaw</span>
+              </h3>
+              <span class="text-xs tabular-nums text-[#888888]">Oct 2020 — Jul 2022 · Warsaw, Poland</span>
+            </div>
+            <p class="mt-2 text-sm leading-[1.65] text-[#666666]">
+              Delivered Mathematics and English as a Second Language instruction across primary and secondary cohorts.
+            </p>
+          </article>
+
+          <article class="py-6">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="text-base font-medium text-[#111111]">
+                Program Coordinator · <span class="font-normal text-[#666666]">Euroweek Foundation</span>
+              </h3>
+              <span class="text-xs tabular-nums text-[#888888]">Nov 2019 — Oct 2020 · Dolnośląskie, Poland</span>
+            </div>
+            <p class="mt-2 text-sm leading-[1.65] text-[#666666]">
+              Coordinated international youth leadership and cultural immersion workshops.
+            </p>
+          </article>
+
+          <article class="py-6">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="text-base font-medium text-[#111111]">
+                Student Exchange Coordinator · <span class="font-normal text-[#666666]">Dejavato Foundation</span>
+              </h3>
+              <span class="text-xs tabular-nums text-[#888888]">Sep 2018 — Aug 2019 · Semarang, Indonesia</span>
+            </div>
+            <p class="mt-2 text-sm leading-[1.65] text-[#666666]">
+              Managed cross-border student exchanges, Erasmus+ collaborations across 7 countries, and ICYE Indonesia digital communications.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           03 / EDUCATION
+      ================================================================== -->
+      <section id="education">
+        <h2 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888] pb-5 border-b border-[#EAEAEA]">
+          03 — Education
+        </h2>
+
+        <div class="divide-y divide-[#EAEAEA] border-b border-[#EAEAEA]">
+          <div class="py-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <h3 class="text-sm font-medium text-[#111111]">
+              Master Degree, Data Science and Business Analytics
+            </h3>
+            <span class="text-sm text-[#666666]">University of Warsaw</span>
+          </div>
+
+          <div class="py-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <h3 class="text-sm font-medium text-[#111111]">
+              Short-Course, Entrepreneurial, Leadership and Managerial
+            </h3>
+            <span class="text-sm text-[#666666]">The Hong Kong Polytechnic University</span>
+          </div>
+
+          <div class="py-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <h3 class="text-sm font-medium text-[#111111]">
+              Bachelor Degree, Mathematics Education
+            </h3>
+            <span class="text-sm text-[#666666]">Universitas Negeri Semarang</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           04 / PUBLICATIONS
+      ================================================================== -->
+      <section id="publications">
+        <h2 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888] pb-5 border-b border-[#EAEAEA]">
+          04 — Publications
+        </h2>
+
+        <div class="divide-y divide-[#EAEAEA] border-b border-[#EAEAEA]">
+          <article class="py-5">
+            <h3 class="text-sm font-medium text-[#111111] leading-[1.6]">
+              Needs Analysis for Experimental Filmmaking to Prevent Violence and Empower Disadvantaged Young People
+            </h3>
+            <p class="mt-1 text-xs text-[#666666]">
+              Reflect-Experiment-Capture project
+            </p>
+          </article>
+
+          <article class="py-5">
+            <h3 class="text-sm font-medium text-[#111111] leading-[1.6]">
+              The Effectiveness of STEM Problem Based Learning Towards Students' Problem Solving Ability at PSS Hanoi on Triangle Course
+            </h3>
+          </article>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           05 / CERTIFICATIONS & LANGUAGES
+      ================================================================== -->
+      <section id="credentials">
+        <h2 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888] pb-5 border-b border-[#EAEAEA]">
+          05 — Certifications &amp; Languages
+        </h2>
+
+        <dl class="divide-y divide-[#EAEAEA] border-b border-[#EAEAEA] text-sm">
+          <div class="py-4 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4">
+            <dt class="sm:col-span-4 font-medium text-[#111111]">Certifications</dt>
+            <dd class="sm:col-span-8 text-[#666666] leading-[1.65]">
+              Foundations of Data Science · Data Analyst with R · Introduction to Generative AI · Linear Regression and Modeling · A Guide to International Data Protection: Education
+            </dd>
+          </div>
+          <div class="py-4 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4">
+            <dt class="sm:col-span-4 font-medium text-[#111111]">Languages</dt>
+            <dd class="sm:col-span-8 text-[#666666] leading-[1.65]">
+              Indonesian (Native) · Javanese (Native) · English (Professional Working) · Polish (Elementary)
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- =================================================================
+           06 / CONTACT
+      ================================================================== -->
+      <section id="contact">
+        <h2 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888] pb-5 border-b border-[#EAEAEA]">
+          06 — Contact
+        </h2>
+
+        <div class="pt-6 space-y-8">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <p class="text-sm text-[#666666]">
+              Reach out directly at
+              <a id="email-address" href="mailto:nursetodwinugroho21@gmail.com" class="text-[#111111] font-medium minimal-link ml-1">nursetodwinugroho21@gmail.com</a>
+            </p>
+            <button onclick="copyEmailAddress()" id="copy-email-btn" class="text-xs text-[#666666] hover:text-[#111111] minimal-link cursor-pointer">
+              Copy address
+            </button>
+          </div>
+
+          <!--
+            Optional Formspree integration:
+            Replace "YOUR_FORMSPREE_ID" with your endpoint ID from https://formspree.io,
+            or leave as-is to open the visitor's pre-filled email client on submit.
+          -->
+          <form id="contact-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" class="space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <label for="sender-name" class="block text-xs text-[#888888] mb-1">Name</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  required
+                  placeholder="Your name"
+                  class="w-full py-2 text-sm text-[#111111] placeholder-[#AAAAAA] bg-transparent border-b border-[#EAEAEA] focus:border-[#111111] focus:outline-none transition"
+                />
+              </div>
+
+              <div>
+                <label for="sender-email" class="block text-xs text-[#888888] mb-1">Email</label>
+                <input
+                  type="email"
+                  id="sender-email"
+                  name="email"
+                  required
+                  placeholder="you@example.com"
+                  class="w-full py-2 text-sm text-[#111111] placeholder-[#AAAAAA] bg-transparent border-b border-[#EAEAEA] focus:border-[#111111] focus:outline-none transition"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label for="sender-message" class="block text-xs text-[#888888] mb-1">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="3"
+                required
+                placeholder="Write a brief note..."
+                class="w-full py-2 text-sm text-[#111111] placeholder-[#AAAAAA] bg-transparent border-b border-[#EAEAEA] focus:border-[#111111] focus:outline-none transition resize-y"
+              ></textarea>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+              <button
+                type="submit"
+                class="px-5 py-2.5 bg-[#111111] text-[#FFFFFF] text-xs font-medium tracking-wide hover:bg-[#333333] transition cursor-pointer self-start"
+              >
+                Send message
+              </button>
+              <span id="form-status" class="text-xs text-[#666666]" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===================================================================
+         FOOTER
+    ==================================================================== -->
+    <footer class="mt-24 pt-6 border-t border-[#EAEAEA] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-[#888888]">
+      <p>© 2026 Nurseto Nugroho · Warsaw, Poland</p>
+      <a href="https://www.linkedin.com/in/nursetonugroho" target="_blank" rel="noopener noreferrer" class="minimal-link text-[#888888]">
+        linkedin.com/in/nursetonugroho
+      </a>
+    </footer>
+
+  </div>
+
+  <!-- =====================================================================
+       PURE WHITE MINIMALIST INITIATIVE DETAIL MODAL
+  ====================================================================== -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-[#FFFFFF]/90" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-[#FFFFFF] text-[#111111] border border-[#111111] max-w-[600px] w-full p-6 sm:p-10 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-4 pb-5 border-b border-[#EAEAEA]">
+        <div>
+          <div class="flex flex-wrap items-center gap-2 text-xs tabular-nums text-[#888888]">
+            <span id="modal-year"></span>
+            <span>·</span>
+            <span id="modal-category"></span>
+            <span>·</span>
+            <span id="modal-org"></span>
+          </div>
+          <h3 id="modal-title" class="text-xl font-medium tracking-[-0.01em] text-[#111111] mt-1"></h3>
+        </div>
+        <button onclick="closeProjectModal()" aria-label="Close modal" class="text-xs text-[#666666] hover:text-[#111111] minimal-link cursor-pointer shrink-0">
+          Close (Esc)
+        </button>
+      </div>
+
+      <div class="py-6 space-y-5 text-sm leading-[1.65]">
+        <div>
+          <h4 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888] mb-1.5">Overview</h4>
+          <p id="modal-summary" class="text-[#111111]"></p>
+        </div>
+
+        <div>
+          <h4 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888] mb-1.5">Execution &amp; Impact</h4>
+          <p id="modal-impact" class="text-[#666666]"></p>
+        </div>
+
+        <div>
+          <h4 class="text-[0.75rem] font-medium uppercase tracking-[0.08em] text-[#888888] mb-1.5">Tools &amp; Methods</h4>
+          <p id="modal-tools" class="text-[#111111]"></p>
+        </div>
+      </div>
+
+      <div class="pt-5 border-t border-[#EAEAEA] flex items-center justify-between text-xs">
+        <a href="https://www.linkedin.com/in/nursetonugroho" target="_blank" rel="noopener noreferrer" class="text-[#111111] font-medium minimal-link">
+          Connect on LinkedIn ↗
+        </a>
+        <button onclick="closeProjectModal()" class="text-[#666666] hover:text-[#111111] minimal-link cursor-pointer">
+          Back to portfolio
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MINIMAL CLICK-TO-COPY TOAST NOTIFICATION
+  ====================================================================== -->
+  <div id="copy-toast" class="fixed bottom-5 right-5 z-40 hidden bg-[#111111] text-[#FFFFFF] text-xs px-3.5 py-2" role="status" aria-live="polite">
+    <span id="copy-toast-text">Copied to clipboard</span>
+  </div>
+
+  <!-- =====================================================================
+       VANILLA JAVASCRIPT
+  ====================================================================== -->
+  <script>
+    const INITIATIVES = [
+      {
+        id: 'admissions-dashboard',
+        year: '2022–Present',
+        category: 'Data & Systems',
+        org: 'American School of Warsaw',
+        title: 'Admissions Data Dashboard',
+        summary: 'Built and maintain a comprehensive real-time enrollment tracking and admissions analytics dashboard supporting strategic forecasting and leadership decisions across a 1,000+ student body from 50+ nationalities.',
+        impact: 'Consolidated inquiry, application, and yield metrics into a unified live view, enabling the Director of Admissions and school leadership to monitor capacity and grade-level enrollment trends continuously.',
+        tools: 'OpenApply CRM, Data Visualization, Enrollment Analytics, R & Spreadsheet Modeling'
+      },
+      {
+        id: 'automated-workflows',
+        year: '2023–Present',
+        category: 'Data & Systems',
+        org: 'American School of Warsaw',
+        title: 'Automated Inquiry-Response Workflows',
+        summary: 'Redesigned inquiry-response pipelines using Google Workspace Studio and OpenApply to accelerate turnaround times and standardize communication for prospective families.',
+        impact: 'Eliminated repetitive manual triage steps while delivering timely, personalized guidance from initial family inquiry through campus tours and application submission.',
+        tools: 'Google Workspace Studio, OpenApply, Workflow Automation'
+      },
+      {
+        id: 'partner-hub',
+        year: '2023–Present',
+        category: 'Operations',
+        org: 'American School of Warsaw',
+        title: 'Centralized Partner Information Hub',
+        summary: 'Launched and manage a centralized portal streamlining collaboration, event coordination, and updates with relocation agencies, embassies, and corporate partners.',
+        impact: 'Created a single source of truth for external relocation partners and diplomatic missions, improving coordination around Open Houses, New Family Orientations, and Transition Coffee events.',
+        tools: 'Stakeholder Operations, Knowledge Management, Event Coordination'
+      },
+      {
+        id: 'market-competitor-analysis',
+        year: '2022–Present',
+        category: 'Data & Systems',
+        org: 'American School of Warsaw',
+        title: 'Market & Competitor Positioning Analysis',
+        summary: 'Conducted enrollment trend modeling and competitive benchmarking to identify growth opportunities and inform strategic admissions planning.',
+        impact: 'Synthesized demographic shifts, international mobility patterns, and regional school positioning into actionable recommendations for admissions strategy.',
+        tools: 'Statistical Modeling, Competitive Benchmarking, Strategic Planning'
+      },
+      {
+        id: 'international-exchange',
+        year: '2018–2019',
+        category: 'Programs',
+        org: 'Dejavato Foundation / ICYE Indonesia',
+        title: 'International Exchange & Erasmus+ Network',
+        summary: 'Conceptualized and managed inbound and outbound student exchange programs and strategic partnerships across 7 countries (Malaysia, Singapore, Australia, Spain, South Korea, Thailand, and Japan).',
+        impact: 'Secured new domestic and international institutional agreements with schools, NGOs, and government partners while managing ICYE Indonesia digital communications and publications.',
+        tools: 'Erasmus+ Coordination, Cross-Border Partnerships, Program Management'
+      }
+    ];
+
+    // Render initiatives list & handle category filters
+    const workListEl = document.getElementById('work-list');
+    const filterButtons = document.querySelectorAll('.work-filter');
+
+    function renderInitiatives(filter = 'all') {
+      const filtered = filter === 'all'
+        ? INITIATIVES
+        : INITIATIVES.filter(item => item.category === filter);
+
+      workListEl.innerHTML = filtered.map(item => `
+        <article
+          onclick="openProjectModal('${item.id}')"
+          class="py-6 group cursor-pointer flex flex-col sm:flex-row sm:items-baseline justify-between gap-2"
+        >
+          <div class="pr-4">
+            <h3 class="text-base font-medium text-[#111111] group-hover:underline underline-offset-4">
+              ${item.title}
+            </h3>
+            <p class="mt-1 text-xs text-[#888888]">
+              ${item.org}
+            </p>
+            <p class="mt-2 text-sm leading-[1.65] text-[#666666]">
+              ${item.summary}
+            </p>
+          </div>
+          <div class="flex items-center gap-2.5 shrink-0 text-xs tabular-nums text-[#888888] pt-1 sm:pt-0">
+            <span>${item.category}</span>
+            <span>·</span>
+            <span>${item.year}</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('font-medium', 'text-[#111111]', 'underline', 'underline-offset-4');
+          b.classList.add('text-[#888888]');
+        });
+        btn.classList.add('font-medium', 'text-[#111111]', 'underline', 'underline-offset-4');
+        btn.classList.remove('text-[#888888]');
+        renderInitiatives(btn.dataset.filter);
+      });
+    });
+
+    // Detail modal
+    const projectModal = document.getElementById('project-modal');
+
+    function openProjectModal(id) {
+      const item = INITIATIVES.find(i => i.id === id);
+      if (!item) return;
+
+      document.getElementById('modal-year').textContent = item.year;
+      document.getElementById('modal-category').textContent = item.category;
+      document.getElementById('modal-org').textContent = item.org;
+      document.getElementById('modal-title').textContent = item.title;
+      document.getElementById('modal-summary').textContent = item.summary;
+      document.getElementById('modal-impact').textContent = item.impact;
+      document.getElementById('modal-tools').textContent = item.tools;
+
+      projectModal.classList.remove('hidden');
+      projectModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeProjectModal() {
+      projectModal.classList.add('hidden');
+      projectModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    projectModal.addEventListener('click', e => {
+      if (e.target === projectModal) closeProjectModal();
+    });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !projectModal.classList.contains('hidden')) {
+        closeProjectModal();
+      }
+    });
+
+    // Click-to-copy email with toast notification
+    let toastTimeout;
+
+    function showToast(message) {
+      const toast = document.getElementById('copy-toast');
+      document.getElementById('copy-toast-text').textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2600);
+    }
+
+    function copyEmailAddress() {
+      const email = 'nursetodwinugroho21@gmail.com';
+      const copyBtn = document.getElementById('copy-email-btn');
+      const helperInput = document.createElement('textarea');
+      helperInput.value = email;
+      document.body.appendChild(helperInput);
+      helperInput.select();
+      try {
+        document.execCommand('copy');
+        if (copyBtn) copyBtn.textContent = 'Copied';
+        showToast(`Copied ${email}`);
+        setTimeout(() => {
+          if (copyBtn) copyBtn.textContent = 'Copy address';
+        }, 2000);
+      } catch (err) {
+        showToast('Unable to copy email');
+      }
+      document.body.removeChild(helperInput);
+    }
+
+    // Contact form handler (opens pre-filled mailto fallback or submits to Formspree if configured)
+    const contactForm = document.getElementById('contact-form');
+    const formStatus = document.getElementById('form-status');
+
+    contactForm.addEventListener('submit', async e => {
+      const endpoint = contactForm.getAttribute('action');
+      const name = document.getElementById('sender-name').value.trim();
+      const email = document.getElementById('sender-email').value.trim();
+      const message = document.getElementById('sender-message').value.trim();
+
+      if (endpoint.includes('YOUR_FORMSPREE_ID')) {
+        e.preventDefault();
+        const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+        window.location.href = `mailto:nursetodwinugroho21@gmail.com?subject=${subject}&body=${body}`;
+        formStatus.textContent = 'Opening your email client...';
+        return;
+      }
+
+      e.preventDefault();
+      formStatus.textContent = 'Sending...';
+      try {
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          body: new FormData(contactForm),
+          headers: { 'Accept': 'application/json' }
+        });
+        if (response.ok) {
+          formStatus.textContent = 'Message sent. Thank you.';
+          contactForm.reset();
+        } else {
+          formStatus.textContent = 'Unable to send message. Please email directly.';
+        }
+      } catch (err) {
+        formStatus.textContent = 'Network error. Please email directly.';
+      }
+    });
+
+    renderInitiatives('all');
+  </script>
+</body>
+</html>
